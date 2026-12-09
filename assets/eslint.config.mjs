@@ -17,6 +17,8 @@ export default [
             "jest.config.js",
             "stylelint.config.mjs",
             "webpack.config.js",
+            "build/source-map-delivery.js",
+            "tests/build/source-map-delivery.test.js",
           ],
         },
       },
